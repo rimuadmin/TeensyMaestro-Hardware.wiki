@@ -1,0 +1,2 @@
+### Activity LED on the Ethernet RJ45 Mag Jack does not blink
+In this scenario, the TeensyMaestro works correctly but no LEDs show on the RJ45 connector. This is caused when the 6-pin ribbon cable is connected to the Teensy 4.1 with the wrong orientation. Reverse the connection and the LED will blink when there is network activity.
