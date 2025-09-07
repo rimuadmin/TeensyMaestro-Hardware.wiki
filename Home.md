@@ -16,7 +16,7 @@ Len's GitHub page has a detailed user manual that explains how to use the Teensy
 
 ## Design Features
 - A main PCB that simplifies building the Teensy Maestro and minimizes wiring errors.
-- A front panel that matches the main PCB that can be fabricated by a PCB manufacturer in aluminum, with a black finish. This inexpensive option will allow a builder to achieve a refined, professional finish.
+- A front panel that matches the main PCB that can be fabricated by a PCB manufacturer in aluminum or FR4, with a black finish. The front panel holes exactly align with the main PCB encoders, display and switches. This inexpensive option will allow a builder to achieve a refined, professional finish.
 - Through-hole components to simplify assembly.
 - PCB headers to connect to the rear panel connectors.
 - I2C bus header for future extensibility.
