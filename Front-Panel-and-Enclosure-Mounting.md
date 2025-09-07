@@ -75,7 +75,7 @@ The paddle connector needs to be wired correctly to work. See the chart below fo
 | GND     | Sleeve     | Black                        |     2      |
 | DOT     | Tip        | Yellow                       |     3      |
 
-![TRS Plug](images/3.5mm_trs_plug.png "TRS Plug")
+![TRS Plug](https://github.com/user-attachments/assets/d1fb5192-d52a-42a1-8e51-716e5623971a)
 
 ## Internal Connections
 
