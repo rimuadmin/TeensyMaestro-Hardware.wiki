@@ -1,1 +1,1 @@
-* Home
+* [Home](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki)
