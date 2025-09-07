@@ -24,7 +24,8 @@ Len's GitHub page has a detailed user manual that explains how to use the Teensy
 - Reduced BOM cost due to part substitution.
 
 ## Main PCB
-
+Front:
 ![TeensyMaestro PCB Front](https://github.com/user-attachments/assets/610bfe85-aaf8-4725-94ed-b9faa8a8bfaf)
 
+Rear:
 ![PCB Rear](https://github.com/user-attachments/assets/284e7eed-440e-4d6f-85b3-aa1c6be4d7d7)
