@@ -1,10 +1,8 @@
-# Ordering the PCB & Front Panel from JLCPCB
 Several individuals have organized group buys of PCBs and Front Panels. Others are planning on providing kits of all the parts. If you want to order your own boards then follow these instructions:
-
 
 > Ordering the Main PCB and Front Panel in the same order will save on shipping costs.
 
-## Add the Main PCB to the cart
+### Add the Main PCB to the cart
 1. Download the zip file (TeensyMaestro Main PCB/production/TeensyMaestro Main PCB_3.0.zip) from this repository to your PC
 2. Open JLCPCB's web page (jlcpcb.com) in your browser
 3. Click 'Order Now'
@@ -16,7 +14,7 @@ Several individuals have organized group buys of PCBs and Front Panels. Others a
 9. Optionally, select 'Surface Finish: LeadFree HASL'
 10. Click 'Save to Cart'.
 
-## Add the Front Panel to the cart
+### Add the Front Panel to the cart
 1. Download the zip file (TeensyMaestro Front Panel/production/TeensyMaestro_Front_Panel_v2.0.zip) from this repository to your PC.
 2. Open JLCPCB's web page (jlcpcb.com) in a browser
 3. Click 'Order Now'
