@@ -5,3 +5,4 @@
 * [Front Panel and Enclosure Mounting](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Front-Panel-and-Enclosure-Mounting)
 * [Bill of Materials](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Bill-of-Materials)
 * [Troubleshooting](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Troubleshooting)
+* [3D Views](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/3D-Views)
