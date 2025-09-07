@@ -15,6 +15,9 @@ Several individuals have organized group buys of PCBs and Front Panels. Others a
 10. Click 'Save to Cart'.
 
 ### Add the Front Panel to the cart
+
+> The Front Panel can be fabricated in aluminum or FR4. Aluminum is more expensive, and in my opinion a better finish, but many people are entirely satisfied with FR4. These instructions describe ordering an aluminum front panel.
+
 1. Download the zip file (TeensyMaestro Front Panel/production/TeensyMaestro_Front_Panel_v2.0.zip) from this repository to your PC.
 2. Open JLCPCB's web page (jlcpcb.com) in a browser
 3. Click 'Order Now'
@@ -28,4 +31,4 @@ Several individuals have organized group buys of PCBs and Front Panels. Others a
 11. Select 'Mark on PCB: Remove Mark' *(If you don't remove this, the fabricator will print the order number on the front panel)*
 12. Click 'Save to Cart'.
 
-Check out and purchase the two boards.
+### Check out and purchase the two boards.
