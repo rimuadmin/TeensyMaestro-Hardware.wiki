@@ -1,3 +1,4 @@
+### Introduction
 Several individuals have organized group buys of PCBs and Front Panels. Others are planning on providing kits of all the parts. If you want to order your own boards then follow these instructions:
 
 > Ordering the Main PCB and Front Panel in the same order will save on shipping costs.
