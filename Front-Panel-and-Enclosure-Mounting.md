@@ -32,7 +32,7 @@ The PCB is designed to hold JST-XH sockets for the headers. These are readily av
 
 ## Rear Panel Connectors
 
-![Rear Enclosure Panel](images/rear_enclosure_panel_50.jpg "Rear Enclosure Panel")
+![Rear Enclosure Panel](https://github.com/user-attachments/assets/ba0d0e36-c4c1-4af3-a35b-8582a7451a23)
 
 For DIY makers, using circular connectors helps make a good looking enclosure. It's much easier to drill a perfectly round hole than it is to cut a perfect square. Using a Step Bit allows you to drill large sized holes. Here's a step bit that is large enough for the rear panel connectors listed below: https://www.amazon.com/dp/B076QC5BWR
 
