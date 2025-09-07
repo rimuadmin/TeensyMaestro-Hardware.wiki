@@ -3,3 +3,4 @@
 * [Ordering the PCB and Front Panel](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Ordering-the-PCB-and-Front-Panel)
 * [PCB Assembly](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/PCB-Assembly)
 * [Front Panel and Enclosure Mounting](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Front-Panel-and-Enclosure-Mounting)
+* [Bill of Materials](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Bill-of-Materials)
