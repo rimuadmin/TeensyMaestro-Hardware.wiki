@@ -1,3 +1,4 @@
+### Introduction
 
 > *Do not solder the display on to the front side of the PCB until all the components on the rear side of the PCB have been soldered. The display covers over component through-holes that can't be soldered after the display is in place.*
 
