@@ -63,7 +63,7 @@ The Straight Key (ST_KEY) input is marked on the PCB with KEY(T), GND(S). These 
 | GND     | Sleeve     | Black                        |     1      |
 | KEY     | Tip        | Red                          |     2      |
 
-![TRS Plug](images/3.5mm_trs_plug.png "TRS Plug")
+![TRS Plug](https://github.com/user-attachments/assets/d1fb5192-d52a-42a1-8e51-716e5623971a)
 
 ### Paddle Connector Jack
 
