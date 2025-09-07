@@ -1,4 +1,6 @@
-# Schematic Design
+## Schematic Design
+
+This PDF in the repository contains a schematic design:
 
 [Schematic Design](https://github.com/rimuadmin/TeensyMaestro-Hardware/blob/main/TeensyMaestro%20Main%20PCB/TeensyMaestro%20Main%20PCB.pdf)
 
