@@ -98,7 +98,7 @@ The large slice encoders have long leads attached that make cable management ins
 
 ## Mounting the Front Panel
 
-![Front Panel with Encoders](images/front_panel_with_encoders.jpg "Front Panel with Encoders")
+![Front Panel with Encoders](https://github.com/user-attachments/assets/4a20ed3a-d56d-4aa9-aed8-b2a822d0b030)
 
 The enclosure listed in the BOM includes a front panel that will not be used. Instead use the aluminum front panel included in this project and was ordered with the PCB.
 
