@@ -2,7 +2,7 @@
 * [Circuit Design](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Circuit-Design)
 * [Ordering the PCB and Front Panel](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Ordering-the-PCB-and-Front-Panel)
 * [PCB Assembly](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/PCB-Assembly)
-* [Enclosure Mounting](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Front-Panel-and-Enclosure-Mounting)
+* [Enclosure Mounting](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Enclosure-Mounting)
 * [Front Panel Mounting](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Front-Panel-Mounting)
 * [Bill of Materials](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Bill-of-Materials)
 * [Troubleshooting](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Troubleshooting)
