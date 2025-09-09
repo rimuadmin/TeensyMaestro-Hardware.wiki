@@ -119,22 +119,22 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 
 ## 8. Solder Header Connectors
 
-1. Solder 2-pin header connectors to the PCB.
+1. Solder 2-pin header connectors to the PCB. Match the connector orientation with the footprint on the PCB.
 ![XH_2-pin_connectors](https://github.com/user-attachments/assets/0ecdf37d-9fdd-45e4-b4a9-2b91677a1d53)
 
-2. Solder 3-pin header connector to the PCB.
+2. Solder 3-pin header connector to the PCB. Match the connector orientation with the footprint on the PCB.
 ![XH_3-pin_connectors](https://github.com/user-attachments/assets/c762fdda-74ee-4639-9a21-2a74af15b464)
 
-3. Solder 4-pin header connector to the PCB.
+3. Solder 4-pin header connector to the PCB. Match the connector orientation with the footprint on the PCB.
 
 > *The 4 holes for the I2C expansion header are right next to the 4 pins for the display. Be careful to use the correct holes for the I2C connector.*
 
 ![XH_4-pin_connector](https://github.com/user-attachments/assets/8adfed6b-c252-49a3-a090-f928e1edf2f2)
 
-4. Solder 5-pin header connector to the PCB.
-![XH_5-pin_connector" src="https://github.com/user-attachments/assets/8c357acb-1005-4250-9199-fa086f2060d2)
+4. Solder 5-pin header connector to the PCB. Match the connector orientation with the footprint on the PCB.
+![XH_5-pin_connector" (https://github.com/user-attachments/assets/8c357acb-1005-4250-9199-fa086f2060d2)
 
-5. Solder remaining header connectors to the PCB.
+5. Solder remaining header connectors to the PCB. Match the connector orientation with the footprint on the PCB.
 
 
 ## 9. Check PCB
