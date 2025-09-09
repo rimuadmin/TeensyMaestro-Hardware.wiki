@@ -101,6 +101,17 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 ![tm_capacitor_positions](https://github.com/user-attachments/assets/ec20ea1a-52b2-40b4-b836-af5f636478b4)
 
 5. Solder resistors to the PCB.
+
+Solder the 1K resistors:
+![resistor-1k-positions](https://github.com/user-attachments/assets/479238d9-6849-4435-91b8-e5cbdfa0a232)
+![resistor-1k-vert-positions](https://github.com/user-attachments/assets/a2f2e0a7-4dac-41ca-8f22-5cc998951779)
+
+Solder the 4.7K resistors:
+![resistor-4k7-positions](https://github.com/user-attachments/assets/62dab001-e371-4a60-b2af-3d72b72baa3c)
+
+Solder the 100 Ohm resistor:
+![resistor-100R-position](https://github.com/user-attachments/assets/0d35ff44-8518-44c7-b533-3ef45ccb8802)
+
 6. Solder header connectors to the PCB.
 
 > *The 4 holes for the I2C expansion header are right next to the 4 pins for the display. Be careful to use the correct holes for the I2C connector.*
