@@ -8,11 +8,12 @@
 
 ## 1. Prepare the Display
 
-#### a. TFT Display Out Of The box
-The display comes with:
+#### a. TFT Display Module
+On the rear of the display module we see:
 - 4 holes for pins on the left side marked sd_cs, sd_mosi, sd-miso and sd_sck. These are for wiring the SD Card and are not used by the circuit. 
 - An SD Card holder.
-- A pin header on the right side
+- A 14-pin header on the right side.
+
 ![tft_display_rear](https://github.com/user-attachments/assets/8e3d8c80-8ec4-406c-aa4a-ec000c8ec8e1)
 
 #### b. Remove the SD Card Holder from the Display
