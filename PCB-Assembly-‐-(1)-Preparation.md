@@ -22,12 +22,19 @@ To fit all the necessary through-hole components onto the TeensyMaestro PCB, we 
 - The metal casing of the SD card holder can short against the leads of through-hole components on the back of the PCB. 
 - If left in place, it can cause the display to tilt or sit unevenly, making it difficult to mount the front panel flush.
 
-#### c. Steps to Remove the SD Card Holder
-1. **Apply Flux** - Dab a small amount of flux on the joints to improve heat transfer and help the solder flow into the braid.
-2. **Add Solder to the Joints** - Reflow the existing joints by adding a small amount of fresh solder to each one.
-3. **Use Solder Wick** - Use solder wick to absorb the molten solder from each joint.
-4. **Remove the Metal Cover** - While heating the corner joints with a soldering iron, gently pry up the metal cover of the SD card holder using tweezers. Don't apply excessive force or the solder pads will lift off the FR4 PCB material.
-5. **Detach the Plastic Connector** - With the cover off, continue heating the pins while using tweezers to lift the plastic connector. 
+#### c. Remove the Metal Cover of the SD Card Holder
+- **Apply Flux** - Dab a small amount of flux on the joints to improve heat transfer and help the solder flow into the braid.
+- **Add Solder to the Joints** - Reflow the existing joints by adding a small amount of fresh solder to each one.
+- **Use Solder Wick** - Use solder wick to absorb the molten solder from each joint.
+- **Remove the Metal Cover** - While heating the corner joints with a soldering iron, gently pry up the metal cover of the SD card holder using tweezers. Don't apply excessive force or the solder pads will lift off the FR4 PCB material.
+
+![tft_display_rear_parts_desolder_1](https://github.com/user-attachments/assets/3b72d9eb-48de-4f68-8630-48081c2f4b5c)
+
+#### c. Remove the SD Card Plastic Connector
+- **Detach the Plastic Connector** - With the cover off, continue heating the pins while using tweezers to lift the plastic connector. 
+
+![tft_display_rear_parts_desolder_2](https://github.com/user-attachments/assets/e5037083-bd06-44b8-8a79-8a066b1ac667)
+
 6. **Clean the Area** - Use isopropyl alcohol and Q-tips to clean off any remaining flux or residue from the PCB.
 
 #### d. Solder 4 Pin Header to Display
