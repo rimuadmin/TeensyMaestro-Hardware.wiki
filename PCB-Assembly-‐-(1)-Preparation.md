@@ -15,6 +15,7 @@ To fit all the necessary through-hole components onto the TeensyMaestro PCB, we 
 - If left in place, it can cause the display to tilt or sit unevenly, making it difficult to mount the front panel flush.
 
 **TFT Display**
+The display comes with a pin header on the right side, and SD Card holder and 4 holes for pins on the left side:
 ![tft_display_rear](https://github.com/user-attachments/assets/8e3d8c80-8ec4-406c-aa4a-ec000c8ec8e1)
 
 
