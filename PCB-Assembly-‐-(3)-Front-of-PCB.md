@@ -8,7 +8,7 @@
 
 > *Check all rear side components have been mounted before this step. You will not have another chance to add them.*
 
-- Solder display to PCB. Be careful that the header pins are all evenly seated on the PCB. 
+- Solder the display to PCB. Be careful that the header pins are all evenly seated on the PCB and the display is level. 
 
 > The 4 left side pins are only required for mechanical support of the display on the PCB. If you prefer, only solder one of the four pins. If the display needs to be desoldered, there are 3 less pins to desolder.
 
