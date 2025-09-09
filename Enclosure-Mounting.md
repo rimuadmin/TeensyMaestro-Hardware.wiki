@@ -47,10 +47,10 @@ The TeensyMaestro must be powered via a USB cable connected to the Teensy 4.1. T
 I chose to have a USB Type-B connector on the rear panel as they are robust connectors. This is often just referred to as a printer cable. A rear connector that has USB Type-A on the inside (matches the internal USB cable) and USB Type-B on the outside: https://www.amazon.com/dp/B0CVX68HCH
 
 Internal:
-![USB-Type-A_to_USB-B_internal](https://github.com/user-attachments/assets/fd96043b-798b-47e6-b90f-a607ab6740cc)
+![USB-Type-A_to_USB-B_internal](https://github.com/user-attachments/assets/b1a64efd-7fd7-4f42-a31c-d38649008ed5)
 
 External:
-![USB-Type-A_to_USB-B_external](https://github.com/user-attachments/assets/9a9ce808-eed0-499a-b660-322c6cccc356)
+![USB-Type-A_to_USB-B_external](https://github.com/user-attachments/assets/c1b03445-2663-4609-8dd9-189541b20670)
 
 ### Internal Ethernet Patch Cable
 A short (1ft or less) SlimRun ethernet patch cable can be used to connect to the Teensy 4.1's RJ45. These SlimRun cables are easier to work with in tight spaces: https://www.monoprice.com/product?p_id=15133 
