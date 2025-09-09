@@ -21,6 +21,10 @@ If you elect to build without the additional panel nuts, be careful not to tight
 ### Large Slice Encoders
 To attach the two large slice encoders, you will need a total of 6 x 3mm diameter x 12mm long screws. I used these: https://www.amazon.com/dp/B0CLLC3G3S 
 
+The leads from the two encoders should then be plugged into the PCB Slice A and Slice B connectors:
+
+![large_encoder_plugin](https://github.com/user-attachments/assets/8fd57f64-af10-4654-b177-f8a37a5cddd1)
+
 ### Enclosure Screws
 You will need 4 screws to attach the panel to the enclosure. Black sheet metal screws with either a button head or truss head will work well.
 
