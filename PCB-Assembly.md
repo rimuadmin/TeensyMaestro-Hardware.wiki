@@ -86,6 +86,8 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 ## 5. PCB Rear Side
 1. Solder 2 x 18-pin IC sockets to the PCB. Check that the socket alignment matches the PCB footprint. The arrow on the picture below shows the indentation on the socket that should match the indentation mark on the component footprint on the PCB.
 
+![mcp23008_positions](https://github.com/user-attachments/assets/280885d5-eb35-4baf-8604-2b6ca924dd77)
+
 ![socket_18_pin](https://github.com/user-attachments/assets/efc6a705-a482-4453-8d89-a9889db23719)
 
 2. Solder 1 x 28-pin IC socket to the PCB. Check that the socket alignment matches the PCB footprint. Depending on the length of the socket leads, trim the leads to reduce the chance of the leads touching the back of the display. The arrow on the picture below shows the indentation on the socket that should match the indentation mark on the component footprint on the PCB.
