@@ -1,4 +1,4 @@
-### Introduction
+## Introduction
 
 > *Do not solder the display on to the front side of the PCB until all the components on the rear side of the PCB have been soldered. The display covers over component through-holes that can't be soldered after the display is in place.*
 
@@ -6,7 +6,7 @@
 - The front side of the PCB holds the display, encoders and push buttons.
 - The reverse side of the PCB holds the Teensy 4.1 micro controller, I/O Expanders, header connectors, resistors and capacitors.
 
-### 1. Prepare the Display
+## 1. Prepare the Display
 
 #### 1a. Remove the SD Card Holder from the Display
 To fit all the necessary through-hole components onto the TeensyMaestro PCB, we had to fully utilize the available board space. One key adjustment involves removing the SD card holder that's built into the display module. There were several reasons for this:
@@ -35,7 +35,7 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 
 ![Remove SD Card holder from Display](https://github.com/user-attachments/assets/a33f42e5-dcbf-4924-8313-a30c69bc0561)
 
-### 2. Solder Male Headers to the Teensy 4.1
+## 2. Solder Male Headers to the Teensy 4.1
 
 #### 2a. Prepare Two 24-Pin Headers for the Long Sides
 1. Count and mark two 24-pin sections on a header strip.
@@ -56,7 +56,7 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 
 ![Teensy 4.1 with pins](https://github.com/user-attachments/assets/1d8c77a5-99d6-493c-9914-972343cdd690)
 
-### 3. Prepare Female Headers for the Teensy 4.1
+## 3. Prepare Female Headers for the Teensy 4.1
 
 #### 3a. Cut Two 24-Pin Female Headers
 1. Count 25 pins on a header strip.
@@ -75,7 +75,7 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 2. Be gentle—cutting near the ends can sometimes crack or distort the housing.
 3. Clean it up and confirm the pin is straight and usable.
 
-### 4. Solder Female Headers to the PCB
+## 4. Solder Female Headers to the PCB
 1. Insert all female headers into your PCB in the correct locations.
 2. Plug the Teensy into the headers (without soldering yet) to align everything flat and square.
 3. Solder the headers to the PCB while the Teensy holds them in place. This helps prevent misalignment.
@@ -83,7 +83,7 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 
 ![Teensy 4.1 Female Headers on PCB](https://github.com/user-attachments/assets/0c70309a-ac64-4115-8323-22d0dc1042d3)
 
-### 5. Rear Side
+## 5. PCB Rear Side
 1. Solder 2 x 18-pin IC sockets to the PCB. Check that the socket alignment matches the PCB footprint. The arrow on the picture below shows the indentation on the socket that should match the indentation mark on the component footprint on the PCB.
 
 ![socket_18_pin](https://github.com/user-attachments/assets/efc6a705-a482-4453-8d89-a9889db23719)
@@ -120,17 +120,17 @@ Solder the 100 Ohm resistor:
 
 7. Carefully check all solder connections. The display will cover some components and you will not have another chance to correct some solder joints.
 
-### 6. Front Side
+## 6. PCB Front Side
 1. Solder the encoders to the PCB.
 2. Solder push button switches to the PCB.
 
-### 7. Display
+## 7. Display
 - *Check all rear side components have been mounted before this step.*
 - Solder display to PCB. Be careful that the header pins are all evenly seated on the PCB. 
 
 > The 4 left side pins are only required for mechanical support of the display on the PCB. If you prefer, only solder one of the four pins. If the display needs to be desoldered, there are 3 less pins to desolder.
 
-### 8. Standoffs
+## 8. Standoffs
 - The standoffs are recommended to prevent the front panel from bowing when the small encoders are tightened against the PCB. 
 - The front panel needs to be kept approx. 8mm from the main board. This height can be obtained by combining a 6mm standoff, a nut and a washer.
 - Before placing the standoff, screw a nut onto the thread followed by a washer. Then insert the combined standoff, nut and washer through the mounting holes from the front of the PCB and screw another nut on the rear of the PCB to hold it in place.
@@ -147,14 +147,14 @@ The front of the PCB should look like this:
 ![TeensyMaestro PCB Front](https://github.com/user-attachments/assets/60991b69-2f20-4858-8401-b8145721f2e0)
 
 
-### 9. ICs
+## 9. ICs
 - Insert 2 x MCP23008 I/O Expanders into 18-pin sockets. Check that the chip alignment matches the PCB footprint and socket alignment.
 - Insert 1 x MCP23017 I/O Expander into 28-pin socket. Check that the chip alignment matches the PCB footprint and socket alignment.
 - Insert Teensy 4.1 into socket.
 
 ![TeensyMaestro PCB Rear with ICs](https://github.com/user-attachments/assets/b7792ddb-e34e-4729-8c98-4f3e49418dbe)
 
-### 10. PCB Bring-Up Steps
+## 10. PCB Bring-Up Steps
 - Visually inspect PCB for obvious defects like shorts, bad solder joints, broken traces, or mis-placed components.
 - Use a multi-meter to measure conductivity between 5v, 3.3v and GND test points to make sure there are no shorts.
 - Apply power to the PCB via the Teensy 4.1 USB connector.
