@@ -1,81 +1,4 @@
-## Introduction
-
-> *Do not solder the display on to the front side of the PCB until all the components on the rear side of the PCB have been soldered. The display covers over component through-holes that can't be soldered after the display is in place.*
-
-- The slice tuning encoders are attached directly to the front panel, with openings in the main PCB to allow the encoders to pass through.
-- The front side of the PCB holds the display, encoders and push buttons.
-- The reverse side of the PCB holds the Teensy 4.1 micro controller, I/O Expanders, header connectors, resistors and capacitors.
-
-## 1. Prepare the Display
-
-#### 1a. Remove the SD Card Holder from the Display
-To fit all the necessary through-hole components onto the TeensyMaestro PCB, we had to fully utilize the available board space. One key adjustment involves removing the SD card holder that's built into the display module. There were several reasons for this:
-- The SD card holder is not connected to the TeensyMaestro circuit, so it serves no functional purpose. 
-- The metal casing of the SD card holder can short against the leads of through-hole components on the back of the PCB. 
-- If left in place, it can cause the display to tilt or sit unevenly, making it difficult to mount the front panel flush.
-
-**Steps to Remove the SD Card Holder:**
-1. **Apply Flux** - Dab a small amount of flux on the joints to improve heat transfer and help the solder flow into the braid.
-2. **Add Solder to the Joints** - Reflow the existing joints by adding a small amount of fresh solder to each one.
-3. **Use Solder Wick** - Use solder wick to absorb the molten solder from each joint.
-4. **Remove the Metal Cover** - While heating the corner joints with a soldering iron, gently pry up the metal cover of the SD card holder using tweezers. Don't apply excessive force or the solder pads will lift off the FR4 PCB material.
-5. **Detach the Plastic Connector** - With the cover off, continue heating the pins while using tweezers to lift the plastic connector. 
-6. **Clean the Area** - Use isopropyl alcohol and Q-tips to clean off any remaining flux or residue from the PCB.
-
-#### 1b. Solder 4 Pin Header to Display
-This 4-pin header is not used by the circuit, but must be added to provide mechanical support for the display on the PCB.
-
-1. Count and mark a 4-pin section of a header strip.
-2. Cut cleanly between the 4th and 5th pins.
-3. Smooth edges with a file or sanding block if sharp or uneven.
-4. Solder the 4 pin header to the left side of the display.
-5. The pin headers on each side should now be the same height.
-
-In this picture, the SD Card holder has been removed and the 4 pin header soldered to the left side of the display PCB:
-
-![Remove SD Card holder from Display](https://github.com/user-attachments/assets/a33f42e5-dcbf-4924-8313-a30c69bc0561)
-
-## 2. Solder Male Headers to the Teensy 4.1
-
-#### 2a. Prepare Two 24-Pin Headers for the Long Sides
-1. Count and mark two 24-pin sections on a header strip.
-2. Cut cleanly between the 24th and 25th pins.
-3. Smooth edges with a file or sanding block if sharp or uneven.
-4. Repeat for the second 24-pin header.
-
-#### 2b. Create a 5-Pin Header for GND, PROG, and ON/OFF Pins
-1. Count and cut a 5-pin section.
-2. Check alignment: These 5 pins go on the short side of the Teensy, opposite the USB connector (above the SD card slot area).
-3. Clean up the cut edge if needed.
-
-#### 2c. Create a 1-Pin Header for VUSB
-1. Cut a single pin from the strip.
-2. Use pliers to gently remove any excess plastic or bent pins.
-
-#### 2d. Solder Male Headers to the Teensy 4.1
-
-![Teensy 4.1 with pins](https://github.com/user-attachments/assets/1d8c77a5-99d6-493c-9914-972343cdd690)
-
-## 3. Prepare Female Headers for the Teensy 4.1
-
-#### 3a. Cut Two 24-Pin Female Headers
-1. Count 25 pins on a header strip.
-2. Cut on the 25th pin using side cutters. This preserves 24 usable sockets in the segment before the cut.
-3. Trim plastic burrs from the cut end using a file or sandpaper if needed.
-4. Repeat to create a second 24-pin female header.
-5. Dry fit both on the long edges of the Teensy to verify alignment.
-
-#### 3b. Cut a 5-Pin Header for GND, PROG, ON/OFF
-1. Count 6 pins and cut on the 6th pin—this gives you a 5-socket segment.
-2. Inspect and clean the edges to ensure all 5 sockets are usable.
-3. This header will align with the 5-pin row near the SD card slot, opposite the USB port.
-
-#### 3c. Cut a 1-Pin Header for VUSB
-1. Cut on the 2nd pin to create a single-socket header.
-2. Be gentle—cutting near the ends can sometimes crack or distort the housing.
-3. Clean it up and confirm the pin is straight and usable.
-
-## 4. Solder Female Headers to the PCB
+## 1. Solder Female Headers to the PCB
 1. Insert all female headers into your PCB in the correct locations.
 2. Plug the Teensy into the headers (without soldering yet) to align everything flat and square.
 3. Solder the headers to the PCB while the Teensy holds them in place. This helps prevent misalignment.
@@ -83,7 +6,7 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 
 ![Teensy 4.1 Female Headers on PCB](https://github.com/user-attachments/assets/0c70309a-ac64-4115-8323-22d0dc1042d3)
 
-## 5. PCB Rear Side - Sockets
+## 2. Sockets
 1. Solder 2 x 18-pin IC sockets to the PCB. Check that the socket alignment matches the PCB footprint. The arrow on the picture below shows the indentation on the socket that should match the indentation mark on the component footprint on the PCB.
 
 ![mcp23008_positions](https://github.com/user-attachments/assets/280885d5-eb35-4baf-8604-2b6ca924dd77)
@@ -98,12 +21,12 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 
 ![opto_isolator_position](https://github.com/user-attachments/assets/1f2f5096-4208-4206-8dd6-b01e88a8be18)
 
-## 6. Solder Capacitors
+## 3. Solder Capacitors
 
 1. Solder capacitors to the PCB. All the capacitors are the same value and they are not polarized, so orientation doesn't matter. This diagram shows the position of all the capacitors outlined in red:
 ![tm_capacitor_positions](https://github.com/user-attachments/assets/ec20ea1a-52b2-40b4-b836-af5f636478b4)
 
-## 7. Solder Resistors
+## 4. Solder Resistors
 
 1. Solder the 1K horizontal resistors (R1, R2, R3, R4) to the PCB:
 ![resistor-1k-positions](https://github.com/user-attachments/assets/479238d9-6849-4435-91b8-e5cbdfa0a232)
@@ -117,7 +40,7 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 4. Solder the 100 Ohm resistor (R5) to the PCB:
 ![resistor-100R-position](https://github.com/user-attachments/assets/0d35ff44-8518-44c7-b533-3ef45ccb8802)
 
-## 8. Solder Header Connectors
+## 5. Solder Header Connectors
 
 1. Solder 2-pin header connectors to the PCB. Match the connector orientation with the footprint on the PCB.
 ![XH_2-pin_connectors](https://github.com/user-attachments/assets/0ecdf37d-9fdd-45e4-b4a9-2b91677a1d53)
@@ -136,8 +59,7 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 
 5. Solder remaining header connectors to the PCB. Match the connector orientation with the footprint on the PCB.
 
-
-## 9. Check PCB
+## 6. Check PCB
 
 1. Carefully check all solder connections. The display will cover some components and you will not have another chance to correct some solder joints.
 
