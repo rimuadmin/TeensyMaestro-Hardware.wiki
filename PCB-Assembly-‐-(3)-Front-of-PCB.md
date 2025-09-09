@@ -29,13 +29,13 @@ The front of the PCB should look like this:
 ![TeensyMaestro PCB Front](https://github.com/user-attachments/assets/60991b69-2f20-4858-8401-b8145721f2e0)
 
 ## 5. ICs
-- Insert 2 x MCP23008 I/O Expanders into 18-pin sockets. They are each oriented in different directions. Check that the chip alignment matches the PCB footprint and socket alignment.
+- Insert 2 x MCP23008 I/O Expanders (U4, U5) into 18-pin sockets. They are each oriented in different directions. Check that the chip alignment matches the PCB footprint and socket alignment.
 
-Left side MCP23008:
+Left side MCP23008 (U5):
 
 ![mcp23008_left_position](https://github.com/user-attachments/assets/e18c3ec3-82ee-42a4-949d-3a9989f256f3)
 
-Right side MCP23008:
+Right side MCP23008 (U4):
 
 ![mcp23008_position](https://github.com/user-attachments/assets/0bf34816-b83f-432a-bd36-5271b2db108b)
 
