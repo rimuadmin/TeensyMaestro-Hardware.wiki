@@ -1,4 +1,4 @@
-## Mounting the Front Panel
+### Mounting the Front Panel
 
 ![Front Panel with Encoders](https://github.com/user-attachments/assets/4a20ed3a-d56d-4aa9-aed8-b2a822d0b030)
 
