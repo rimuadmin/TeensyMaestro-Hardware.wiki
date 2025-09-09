@@ -112,6 +112,8 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 - Repeat for all 6 mounting holes.
 - The other ends of the standoffs will not be attached to the front panel, but this will provide enough mechanical support to prevent the panel from bowing.
 
+![PCB_standoffs](https://github.com/user-attachments/assets/9fb6b518-4c0b-4d8e-a44f-74501e0b3ddd)
+
 Standoff measurements:
 
 ![Standoff size](https://github.com/user-attachments/assets/40e426b2-fc01-4455-9f03-967dec39fa94)
