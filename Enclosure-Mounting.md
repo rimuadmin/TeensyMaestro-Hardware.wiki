@@ -41,6 +41,8 @@ For DIY makers, using circular connectors helps make a good looking enclosure. I
 ### Internal USB Cable
 The TeensyMaestro must be powered via a USB cable connected to the Teensy 4.1. There is not a lot of room between the Slice A encoder and the Teensy 4.1, but using a USB cable with 90 degree left angle connector solves this issue. https://www.amazon.com/dp/B003YKX6W2
 
+![USB LH Connector](https://github.com/user-attachments/assets/80c66446-fd99-4a2d-8187-c2a277a889a8)
+
 ### USB Panel Mount Connector
 I chose to have a USB Type-B connector on the rear panel as they are robust connectors. This is often just referred to as a printer cable. A rear connector that has USB Type-A on the inside (matches the internal USB cable) and USB Type-B on the outside: https://www.amazon.com/dp/B0CVX68HCH
 
