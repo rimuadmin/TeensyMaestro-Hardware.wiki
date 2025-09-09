@@ -13,8 +13,8 @@
 > The 4 left side pins are only required for mechanical support of the display on the PCB. If you prefer, only solder one of the four pins. If the display needs to be desoldered, there are 3 less pins to desolder.
 
 ## 4. Standoffs
-- The standoffs are recommended to prevent the front panel from bowing when the small encoders are tightened against the PCB. 
-- The front panel needs to be kept approx. 8mm from the main board. This height can be obtained by combining a 6mm standoff, a nut and a washer.
+- The standoffs are needed to prevent the front panel from bowing when the small encoders are tightened against the PCB. 
+- The front panel needs to be kept approx. 8mm from the main board. This height can be achieved by combining a 6mm standoff, a nut and a washer.
 - Before placing the standoff, screw a nut onto the thread followed by a washer. Then insert the combined standoff, nut and washer through the mounting holes from the front of the PCB and screw another nut on the rear of the PCB to hold it in place.
 - Repeat for all 6 mounting holes.
 - The top of the standoffs will not be attached to the front panel, but this will provide mechanical support to prevent the panel from bowing.
