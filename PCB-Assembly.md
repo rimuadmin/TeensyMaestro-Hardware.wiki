@@ -102,8 +102,10 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 
 5. Solder resistors to the PCB.
 
-Solder the 1K resistors:
+Solder the 1K horizontal resistors:
 ![resistor-1k-positions](https://github.com/user-attachments/assets/479238d9-6849-4435-91b8-e5cbdfa0a232)
+
+Solder the 1K vertical resistor:
 ![resistor-1k-vert-positions](https://github.com/user-attachments/assets/a2f2e0a7-4dac-41ca-8f22-5cc998951779)
 
 Solder the 4.7K resistors:
