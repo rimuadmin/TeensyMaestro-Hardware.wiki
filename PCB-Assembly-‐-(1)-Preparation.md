@@ -8,17 +8,17 @@
 
 ## 1. Prepare the Display
 
-#### 1. TFT Display Out Of The box
+#### a. TFT Display Out Of The box
 The display comes with a pin header on the right side, and SD Card holder and 4 holes for pins on the left side:
 ![tft_display_rear](https://github.com/user-attachments/assets/8e3d8c80-8ec4-406c-aa4a-ec000c8ec8e1)
 
-#### 2. Remove the SD Card Holder from the Display
+#### b. Remove the SD Card Holder from the Display
 To fit all the necessary through-hole components onto the TeensyMaestro PCB, we had to fully utilize the available board space. One key adjustment involves removing the SD card holder that's built into the display module. There were several reasons for this:
 - The SD card holder is not connected to the TeensyMaestro circuit, so it serves no functional purpose. 
 - The metal casing of the SD card holder can short against the leads of through-hole components on the back of the PCB. 
 - If left in place, it can cause the display to tilt or sit unevenly, making it difficult to mount the front panel flush.
 
-#### 3. Steps to Remove the SD Card Holder
+#### c. Steps to Remove the SD Card Holder
 1. **Apply Flux** - Dab a small amount of flux on the joints to improve heat transfer and help the solder flow into the braid.
 2. **Add Solder to the Joints** - Reflow the existing joints by adding a small amount of fresh solder to each one.
 3. **Use Solder Wick** - Use solder wick to absorb the molten solder from each joint.
@@ -26,7 +26,7 @@ To fit all the necessary through-hole components onto the TeensyMaestro PCB, we 
 5. **Detach the Plastic Connector** - With the cover off, continue heating the pins while using tweezers to lift the plastic connector. 
 6. **Clean the Area** - Use isopropyl alcohol and Q-tips to clean off any remaining flux or residue from the PCB.
 
-#### 4. Solder 4 Pin Header to Display
+#### d. Solder 4 Pin Header to Display
 This 4-pin header is not used by the circuit, but must be added to provide mechanical support for the display on the PCB.
 
 1. Count and mark a 4-pin section of a header strip.
@@ -41,40 +41,40 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 
 ## 2. Solder Male Headers to the Teensy 4.1
 
-#### 2a. Prepare Two 24-Pin Headers for the Long Sides
+#### a. Prepare Two 24-Pin Headers for the Long Sides
 1. Count and mark two 24-pin sections on a header strip.
 2. Cut cleanly between the 24th and 25th pins.
 3. Smooth edges with a file or sanding block if sharp or uneven.
 4. Repeat for the second 24-pin header.
 
-#### 2b. Create a 5-Pin Header for GND, PROG, and ON/OFF Pins
+#### b. Create a 5-Pin Header for GND, PROG, and ON/OFF Pins
 1. Count and cut a 5-pin section.
 2. Check alignment: These 5 pins go on the short side of the Teensy, opposite the USB connector (above the SD card slot area).
 3. Clean up the cut edge if needed.
 
-#### 2c. Create a 1-Pin Header for VUSB
+#### c. Create a 1-Pin Header for VUSB
 1. Cut a single pin from the strip.
 2. Use pliers to gently remove any excess plastic or bent pins.
 
-#### 2d. Solder Male Headers to the Teensy 4.1
+#### d. Solder Male Headers to the Teensy 4.1
 
 ![Teensy 4.1 with pins](https://github.com/user-attachments/assets/1d8c77a5-99d6-493c-9914-972343cdd690)
 
 ## 3. Prepare Female Headers for the Teensy 4.1
 
-#### 3a. Cut Two 24-Pin Female Headers
+#### a. Cut Two 24-Pin Female Headers
 1. Count 25 pins on a header strip.
 2. Cut on the 25th pin using side cutters. This preserves 24 usable sockets in the segment before the cut.
 3. Trim plastic burrs from the cut end using a file or sandpaper if needed.
 4. Repeat to create a second 24-pin female header.
 5. Dry fit both on the long edges of the Teensy to verify alignment.
 
-#### 3b. Cut a 5-Pin Header for GND, PROG, ON/OFF
+#### b. Cut a 5-Pin Header for GND, PROG, ON/OFF
 1. Count 6 pins and cut on the 6th pin—this gives you a 5-socket segment.
 2. Inspect and clean the edges to ensure all 5 sockets are usable.
 3. This header will align with the 5-pin row near the SD card slot, opposite the USB port.
 
-#### 3c. Cut a 1-Pin Header for VUSB
+#### c. Cut a 1-Pin Header for VUSB
 1. Cut on the 2nd pin to create a single-socket header.
 2. Be gentle—cutting near the ends can sometimes crack or distort the housing.
 3. Clean it up and confirm the pin is straight and usable.
