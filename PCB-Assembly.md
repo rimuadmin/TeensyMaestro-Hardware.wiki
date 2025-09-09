@@ -89,7 +89,10 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 ![socket_18_pin](https://github.com/user-attachments/assets/efc6a705-a482-4453-8d89-a9889db23719)
 
 2. Solder 1 x 28-pin IC socket to the PCB. Check that the socket alignment matches the PCB footprint. Depending on the length of the socket leads, trim the leads to reduce the chance of the leads touching the back of the display.
-3. Solder the opto-isolator to the PCB. Check the alignment to ensure the opto-isolator is oriented correctly.
+3. Solder the opto-isolator to the PCB. Check the alignment to ensure the opto-isolator is oriented correctly. The picture below shows the dot on the opto-isolator that should match the position of the dot on the PCB.
+
+![opto_isolator_position](https://github.com/user-attachments/assets/1f2f5096-4208-4206-8dd6-b01e88a8be18)
+
 4. Solder capacitors to the PCB.
 5. Solder resistors to the PCB.
 6. Solder header connectors to the PCB.
