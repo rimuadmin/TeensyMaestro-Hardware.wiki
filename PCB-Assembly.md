@@ -132,7 +132,7 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 ![XH_4-pin_connector](https://github.com/user-attachments/assets/8adfed6b-c252-49a3-a090-f928e1edf2f2)
 
 4. Solder 5-pin header connector to the PCB. Match the connector orientation with the footprint on the PCB.
-![XH_5-pin_connector" (https://github.com/user-attachments/assets/8c357acb-1005-4250-9199-fa086f2060d2)
+![XH_5-pin_connector](https://github.com/user-attachments/assets/8c357acb-1005-4250-9199-fa086f2060d2)
 
 5. Solder remaining header connectors to the PCB. Match the connector orientation with the footprint on the PCB.
 
