@@ -96,7 +96,10 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 
 ![opto_isolator_position](https://github.com/user-attachments/assets/1f2f5096-4208-4206-8dd6-b01e88a8be18)
 
-4. Solder capacitors to the PCB. All the capacitors are the same value and they are not polarized, so orientation doesn't matter.
+4. Solder capacitors to the PCB. All the capacitors are the same value and they are not polarized, so orientation doesn't matter. This diagram shows the position of all the capacitors outlined in red:
+
+![tm_capacitor_positions](https://github.com/user-attachments/assets/ec20ea1a-52b2-40b4-b836-af5f636478b4)
+
 5. Solder resistors to the PCB.
 6. Solder header connectors to the PCB.
 
