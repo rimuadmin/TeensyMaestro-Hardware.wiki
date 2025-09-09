@@ -151,6 +151,9 @@ The front of the PCB should look like this:
 
 ## 9. ICs
 - Insert 2 x MCP23008 I/O Expanders into 18-pin sockets. Check that the chip alignment matches the PCB footprint and socket alignment.
+
+![mcp23008_position](https://github.com/user-attachments/assets/0bf34816-b83f-432a-bd36-5271b2db108b)
+
 - Insert 1 x MCP23017 I/O Expander into 28-pin socket. Check that the chip alignment matches the PCB footprint and socket alignment.
 - Insert Teensy 4.1 into socket.
 
