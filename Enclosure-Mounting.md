@@ -44,9 +44,11 @@ The TeensyMaestro must be powered via a USB cable connected to the Teensy 4.1. T
 ![USB LH Connector](https://github.com/user-attachments/assets/80c66446-fd99-4a2d-8187-c2a277a889a8)
 
 ### USB Panel Mount Connector
-I chose to have a USB Type-B connector on the rear panel as they are robust connectors. This is often just referred to as a printer cable. A rear connector that has USB Type-A on the inside (matches the internal USB cable) and USB Type-B on the outside: https://www.amazon.com/dp/B0CVX68HCH
+I chose to have a USB Type-B connector on the rear panel as they are robust connectors. This is the same USB connector as used on printers. A rear connector that has USB Type-A on the inside (matches the internal USB cable) and USB Type-B on the outside: https://www.amazon.com/dp/B0CVX68HCH
 
 ![USB-Type-A_to_USB-B](https://github.com/user-attachments/assets/2385debd-95dc-4cd6-b5c4-ddf2c8827c83)
+
+Some builders prefer to use USB-C for the external connector as that is rapidly becoming the standard, especially in some regions like the EU.
 
 ### RJ45 Ethernet Connector
 
