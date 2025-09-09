@@ -114,11 +114,15 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 8. Solder the 100 Ohm resistor (R5) to the PCB:
 ![resistor-100R-position](https://github.com/user-attachments/assets/0d35ff44-8518-44c7-b533-3ef45ccb8802)
 
-9. Solder header connectors to the PCB.
+9. Solder 2-pin header connectors to the PCB.
+
+![XH_2-pin_connectors](https://github.com/user-attachments/assets/0ecdf37d-9fdd-45e4-b4a9-2b91677a1d53)
+
+10. Solder remaining header connectors to the PCB.
 
 > *The 4 holes for the I2C expansion header are right next to the 4 pins for the display. Be careful to use the correct holes for the I2C connector.*
 
-10. Carefully check all solder connections. The display will cover some components and you will not have another chance to correct some solder joints.
+11. Carefully check all solder connections. The display will cover some components and you will not have another chance to correct some solder joints.
 
 ## 6. PCB Front Side
 1. Solder the encoders to the PCB.
