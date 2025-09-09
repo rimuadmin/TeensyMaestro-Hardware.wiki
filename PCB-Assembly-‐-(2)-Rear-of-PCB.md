@@ -7,7 +7,7 @@
 ![Teensy 4.1 Female Headers on PCB](https://github.com/user-attachments/assets/0c70309a-ac64-4115-8323-22d0dc1042d3)
 
 ## 2. Sockets
-1. Solder 2 x 18-pin IC sockets to the PCB. Check that the socket alignment matches the PCB footprint. The arrow on the picture below shows the indentation on the socket that should match the indentation mark on the component footprint on the PCB.
+1. Solder 2 x 18-pin IC sockets to the PCB. Check that the socket alignment matches the PCB footprint. Each socket faces a different direction. The arrow on the picture below shows the indentation on the socket that should match the indentation mark on the component footprint on the PCB.
 
 ![mcp23008_positions](https://github.com/user-attachments/assets/280885d5-eb35-4baf-8604-2b6ca924dd77)
 
