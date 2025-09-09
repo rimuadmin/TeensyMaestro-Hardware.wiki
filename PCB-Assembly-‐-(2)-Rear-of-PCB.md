@@ -54,10 +54,11 @@ The arrow on the picture below shows the indentation on the socket that should m
 
 ![XH_4-pin_connector](https://github.com/user-attachments/assets/8adfed6b-c252-49a3-a090-f928e1edf2f2)
 
-4. Solder 5-pin header connector to the PCB. Match the connector orientation with the footprint on the PCB.
+4. Solder 5-pin header connectors to the PCB. Match the connector orientation with the footprint on the PCB.
 ![XH_5-pin_connector](https://github.com/user-attachments/assets/8c357acb-1005-4250-9199-fa086f2060d2)
 
-5. Solder remaining header connectors to the PCB. Match the connector orientation with the footprint on the PCB.
+5. Solder 10-pin header connectors to the PCB. Match the connector orientation with the footprint on the PCB.
+![XH_10-pin_connector](https://github.com/user-attachments/assets/49f667bc-e328-4e32-a126-dcc175101764)
 
 ## 6. Check PCB
 
