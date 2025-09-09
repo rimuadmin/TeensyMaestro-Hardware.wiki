@@ -4,6 +4,12 @@ This PDF in the repository contains a schematic design:
 
 [Schematic Design](https://github.com/rimuadmin/TeensyMaestro-Hardware/blob/main/TeensyMaestro%20Main%20PCB/TeensyMaestro%20Main%20PCB.pdf)
 
+## Gerber Files
+
+[Main PCB](https://github.com/rimuadmin/TeensyMaestro-Hardware/blob/main/TeensyMaestro%20Main%20PCB/production/TeensyMaestro%20Main%20PCB_3.0.zip)
+
+[Front Panel](https://github.com/rimuadmin/TeensyMaestro-Hardware/blob/main/TeensyMaestro%20Front%20Panel/production/TeensyMaestro_Front_Panel_v2.0.zip)
+
 ## Circuit Differences from Original v1 Hardware Design
 - **Multiplexers (CD74HC5067M) → I2C I/O Expanders (MCP23008/MCP23017)** - This frees up some GPIOs on the Teensy for other uses.
 - **Adafruit LCD (HX8357D) & Touch Controller (TSC2007) → ST7796S LCD** - The new LCD has an integrated touch controller, reducing cost from ~$45 to ~$19. It's also slightly larger (4.0" vs. 3.5”) but retains the same 480x320 resolution.
