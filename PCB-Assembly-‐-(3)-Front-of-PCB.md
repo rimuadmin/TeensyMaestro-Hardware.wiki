@@ -32,9 +32,11 @@ The front of the PCB should look like this:
 - Insert 2 x MCP23008 I/O Expanders into 18-pin sockets. They are each oriented in different directions. Check that the chip alignment matches the PCB footprint and socket alignment.
 
 Left side MCP23008:
+
 ![mcp23008_left_position](https://github.com/user-attachments/assets/e18c3ec3-82ee-42a4-949d-3a9989f256f3)
 
 Right side MCP23008:
+
 ![mcp23008_position](https://github.com/user-attachments/assets/0bf34816-b83f-432a-bd36-5271b2db108b)
 
 - Insert 1 x MCP23017 I/O Expander into 28-pin socket. Check that the chip alignment matches the PCB footprint and socket alignment.
