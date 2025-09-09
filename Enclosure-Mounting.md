@@ -48,12 +48,15 @@ I chose to have a USB Type-B connector on the rear panel as they are robust conn
 
 ![USB-Type-A_to_USB-B](https://github.com/user-attachments/assets/2385debd-95dc-4cd6-b5c4-ddf2c8827c83)
 
-### Internal Ethernet Patch Cable
+### RJ45 Ethernet Connector
+
+This circular connector is easy to mount in the back panel of the enclosure: https://www.amazon.com/dp/B09WM84YRF
+
 A short (1ft or less) SlimRun ethernet patch cable can be used to connect to the Teensy 4.1's RJ45. These SlimRun cables are easier to work with in tight spaces: https://www.monoprice.com/product?p_id=15133 
+
 I then used double sided tape to stick the Teensy 4.1's RJ45 Magjack to the inside of the enclosure wall. This seems to hold as long as there isn't a lot of movement on the connectors.
 
-### Ethernet RJ45 Panel Mount Connector
-This circular connector is easy to mount in the back panel of the enclosure: https://www.amazon.com/dp/B09WM84YRF
+![RJ45_Connector](https://github.com/user-attachments/assets/18e4a589-0417-43d2-9ba4-ca91b0b37db8)
 
 ### Rear Panel Jacks
 If needed, there are several headers that can be connected to jacks on the rear panel: Paddles, ST Key, Key Out, PTT In. I used these jacks: https://www.amazon.com/dp/B0C9MDDLNG
