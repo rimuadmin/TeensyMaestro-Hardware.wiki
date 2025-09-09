@@ -116,7 +116,7 @@ In this picture, the SD Card holder has been removed and the 4 pin header solder
 - The front panel needs to be kept approx. 8mm from the main board. This height can be obtained by combining a 6mm standoff, a nut and a washer.
 - Before placing the standoff, screw a nut onto the thread followed by a washer. Then insert the combined standoff, nut and washer through the mounting holes from the front of the PCB and screw another nut on the rear of the PCB to hold it in place.
 - Repeat for all 6 mounting holes.
-- The other ends of the standoffs will not be attached to the front panel, but this will provide mechanical support to prevent the panel from bowing.
+- The top of the standoffs will not be attached to the front panel, but this will provide mechanical support to prevent the panel from bowing.
 
 ![PCB_standoffs](https://github.com/user-attachments/assets/9fb6b518-4c0b-4d8e-a44f-74501e0b3ddd)
 
