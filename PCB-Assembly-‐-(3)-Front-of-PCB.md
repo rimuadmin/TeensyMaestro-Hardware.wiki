@@ -1,8 +1,9 @@
 ## 1. Small Encoders
-1. Solder the small encoders to the PCB.
+a. Solder the small encoders to the PCB.
+![small_encoder_positions](https://github.com/user-attachments/assets/b03e6376-7bd0-416d-aa8b-3f8e54bfcc58)
 
 ## 2. Push Buttons
-1. Solder the push button switches to the PCB.
+a. Solder the push button switches to the PCB.
 
 ## 3. Display
 
