@@ -1,7 +1,7 @@
 ## Introduction
 This section covers recommendations, tips and techniques that I (NV0E) used for building my TeensyMaestro. You may find other ways of wiring the connectors, or have other preferences for the rear panel of the enclosure. The following describes a set of parts and techniques that work to create a successful project. Hopefully this will help with whatever choices you make. Since I was testing multiple revisions of the PCB and determining which parts work best, one of my goals was to make it fairly easy to disconnect the PCB from the enclosure if I needed to. I didn't want to have to desolder anything to take it apart.
 
-> All the enclosure parts listed are included in the Bill of Materials section.
+> All the enclosure parts listed are included in the Bill of Materials - 'Enclosure Mounting Parts' section.
 
 You'll see in the picture below, I haven't added switches for all the header connectors, most notably the CW message buttons are not yet mounted.
 
