@@ -8,11 +8,11 @@ The TeensyMaestro is a custom-built hardware controller first designed by Len (K
 ## What Is This Project?
 This repository describes the version 2 PCB and Front Panel hardware. The intent of this PCB is to simplify the build process, make it easier to produce a polished final product, and replace some components with less expensive alternatives. It has detailed instructions that describe how to order parts, build and assemble a TeensyMaestro using the version 2 hardware. 
 
-Len's documentation for hardware version 1, along with firmware that supports all versions, is available here:
+Len's firmware that supports all versions is available here:
 
 [TeensyMaestro for Flex 6000 Radios](https://github.com/KD0RC/Teensy-Maestro-for-Flex-6000-radios)
 
-Len's GitHub page has a detailed user manual that explains how to use the TeensyMaestro.
+Len's GitHub page has a detailed user manual that explains how to operate the TeensyMaestro and build instructions for version 1.
 
 ## Design Features
 - A main PCB that simplifies building the Teensy Maestro and minimizes wiring errors.
