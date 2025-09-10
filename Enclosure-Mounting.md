@@ -68,17 +68,19 @@ I then used double sided tape to stick the Teensy 4.1's RJ45 Magjack to the insi
 The power switch is a momentary action switch. Click once to turn off, click again to turn on. I used this switch: https://www.amazon.com/dp/B09BKXT1J1
 
 ### PPT In
-This connector is useful if you want to connect a foot switch to activate PTT.
+This connector is useful if you want to connect a foot switch to activate PTT. RCA Phono connectors are the most commonly used for PTT In. I used these: https://www.amazon.com/dp/B093YX4L9X
 
 ### Program Switch
 The program switch is a momentary action switch. It is required so that the firmware can be installed and updated in the future. i used this switch: https://www.amazon.com/dp/B09BKXT1J1
 
-### Rear Panel Jacks
-If needed, there are several headers that can be connected to jacks on the rear panel: Paddles, ST Key, Key Out, PTT In. I used these jacks: https://www.amazon.com/dp/B0C9MDDLNG
+### Key Out Connector Jack
+I used these jacks: https://www.amazon.com/dp/B0C9MDDLNG
 
 The Key Out is polarized - make sure that the GND wire connects to the shield of the panel jack.
 
 ### Straight Key Connector Jack
+
+I used these jacks: https://www.amazon.com/dp/B0C9MDDLNG
 
 The Straight Key (ST_KEY) input is marked on the PCB with KEY(T), GND(S). These describe the parts of the jack: T=Tip, S=Shield
 
@@ -91,6 +93,8 @@ The Straight Key (ST_KEY) input is marked on the PCB with KEY(T), GND(S). These 
 ![TRS Plug](https://github.com/user-attachments/assets/d1fb5192-d52a-42a1-8e51-716e5623971a)
 
 ### Paddle Connector Jack
+
+I used these jacks: https://www.amazon.com/dp/B0C9MDDLNG
 
 The paddle connector needs to be wired correctly to work. See the chart below for the pinout and wiring colors. The PCB is marked with DOT(T), GND(S), DSH(R). These describe the parts of the jack: T=Tip, S=Shield, R=Ring
 
