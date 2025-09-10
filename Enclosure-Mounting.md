@@ -38,7 +38,7 @@ The PCB is designed to hold JST-XH sockets for the headers. These are readily av
 
 ## Rear Panel Connectors
 
-![Rear Enclosure Panel](https://github.com/user-attachments/assets/ba0d0e36-c4c1-4af3-a35b-8582a7451a23)
+![rear_enclosure_panel](https://github.com/user-attachments/assets/475e1a69-d6a5-40b3-a997-6913edda66dd)
 
 For DIY makers, using circular connectors helps make a good looking enclosure. It's much easier to drill a perfectly round hole than it is to cut a perfect square. Using a Step Bit allows you to drill large sized holes. Here's a step bit that is large enough for the rear panel connectors listed below: https://www.amazon.com/dp/B076QC5BWR
 
@@ -63,6 +63,15 @@ A short (1ft or less) SlimRun ethernet patch cable can be used to connect to the
 I then used double sided tape to stick the Teensy 4.1's RJ45 Magjack to the inside of the enclosure wall. This seems to hold as long as there isn't a lot of movement on the connectors.
 
 ![RJ45_Connector](https://github.com/user-attachments/assets/18e4a589-0417-43d2-9ba4-ca91b0b37db8)
+
+### Power Switch
+The power switch is a momentary action switch. Click once to turn off, click again to turn on.
+
+### PPT In
+This connector is useful if you want to connect a foot switch to activate PTT.
+
+### Program Switch
+The program switch is a momentary action switch. It is required so that the firmware can be installed and updated in the future.
 
 ### Rear Panel Jacks
 If needed, there are several headers that can be connected to jacks on the rear panel: Paddles, ST Key, Key Out, PTT In. I used these jacks: https://www.amazon.com/dp/B0C9MDDLNG
