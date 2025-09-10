@@ -49,6 +49,7 @@ The maker has a lot of flexibility in how the PCB is wired internally and what c
 | Black Sheet Metal Screws				      |   4   | |
 | Black Button Head Socket Cap M3 Screws      |   6   | https://www.amazon.com/dp/B0CLLC3G3S         |
 | 12mm Momentary Push Button Switch           | See note | The number of 12mm push button switches you need depends on which buttons you plan to add to the enclosure. The following are possible uses: Power Switch, Program Switch, CW message Switches (6), PTT Switch, Tune Switch. 1 pack of contains 5 switches: https://www.amazon.com/dp/B09BKXT1J1 |
+| Female RCA Phono Panel Mount Connector      | 1 | RCA plugs are the most commonly used connectors for PTT In. 1 pack contains 6 connectors: https://www.amazon.com/dp/B093YX4L9X |
 
 
 
