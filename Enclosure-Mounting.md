@@ -24,14 +24,14 @@ The PCB is designed to hold JST-XH sockets for the headers. These are readily av
 | SLICE B     | Required | A 5-pin connector for 5V, GND, Phase A, GND and Phase B that connects to the large encoder on the right side. |
 | TUNE        | Optional | A 2-pin connector for a Tune switch mounted in the enclosure. |
 | KEY OUT     | Optional | A 2-pin connector for a rear-panel connector for CW Key output. This output uses an opto-coupler for electrical isolation. |
-| PTT SW      | Optional | A 2-pin connector that can optionally be connected to a momentary contact push-to-talk switch that can be mounted in the enclosure. |
-| PTT IN      | Optional | A 2-pin connector that can optionally be connected to a rear-panel connector for a foot-switch. |
+| PTT SW      | Optional | A 2-pin connector that can be connected to a momentary contact push-to-talk switch that can be mounted in the enclosure. |
+| PTT IN      | Optional | A 2-pin connector that can be connected to a rear-panel connector for a foot-switch. |
 | SIDE TONE   | Optional | A 2-pin connector for a speaker or side-tone amplifier and speaker. |
 | ST KEY      | Optional | A 2-pin connector for a rear-panel connector for a CW straight key. |
 | PADDLES     | Optional | A 3-pin connector for DOT (Tip), GND (Shield), DASH (Ring), which connect to a rear-panel connector for CW paddles. |
 | I2C         | Optional | A 4-pin connector for SDA, SCL, GND, 3.3V that can be used for future expansion of the I2C bus to another internal PCB. |
 | ON_OFF      | Recommended | A 2-pin connector for a momentary contact switch to turn the TeensyMaestro on or off. |
-| PROGRAM     | Required | A 2-pin connector for a momentary contact switch to put the Teensy 4.1 into programming mode. |
+| PROGRAM     | Required | A 2-pin connector for a momentary contact switch to put the Teensy 4.1 into programming mode. This is required for installing and upgrading the firmware. |
 | MIC_PROFILE | Optional | A 2-pin connector that can be connected to a 3PDT switch for switching between two mics and two Flex mic profiles. |
 | CW_MSGS, ACC8, ACC9 | Optional | A 10-pin connector for connection to GND and 6 CW message playback buttons mounted in the enclosure. Two additional accessory pins are included for future use. |
 | ACC0 - ACC7   | Optional | A 10-pin connector for GND and 8 accessory pins for future use. |
