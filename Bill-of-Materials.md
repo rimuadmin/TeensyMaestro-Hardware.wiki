@@ -48,14 +48,9 @@ The maker has a lot of flexibility in how the PCB is wired internally and what c
 | 3.5mm Jack socket                           |   1   | https://www.amazon.com/dp/B0C9MDDLNG         |
 | Black Sheet Metal Screws				      |   4   | |
 | Black Button Head Socket Cap M3 Screws      |   6   | https://www.amazon.com/dp/B0CLLC3G3S         |
-| 12mm Momentary Push Button Switch           | See note | 1 pack of contains 5 switches: https://www.amazon.com/dp/B09BKXT1J1 |
+| 12mm Momentary Push Button Switch           | See note | The number of 12mm push button switches you need depends on which buttons you plan to add to the enclosure. The following are possible uses: Power Switch, Program Switch, CW message Switches (6), PTT Switch, Tune Switch. 1 pack of contains 5 switches: https://www.amazon.com/dp/B09BKXT1J1 |
 
-The number of 12mm push button switches you need depends on which buttons you plan to add to the enclosure. There following are possible uses:
-- Power Switch
-- Program Switch
-- CW message Switches (6)
-- PTT Switch
-- Tune Switch
+
 
 ### Tools
 | Item                                       | Qty   | URL                                          |
