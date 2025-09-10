@@ -21,6 +21,10 @@ c. Solder the opto-isolator to the PCB. Check the alignment to ensure the opto-i
 
 ![opto_isolator_position](https://github.com/user-attachments/assets/1f2f5096-4208-4206-8dd6-b01e88a8be18)
 
+PCB with sockets and optocoupler:
+![pcb_sockets_opto](https://github.com/user-attachments/assets/7c6bd3e9-0010-497d-a0d0-2c693b7a4114)
+
+
 ## 3. Solder Capacitors
 
 a. Solder capacitors to the PCB. All the capacitors are the same value and they are not polarized, so orientation doesn't matter. This diagram shows the position of all the capacitors outlined in red:
