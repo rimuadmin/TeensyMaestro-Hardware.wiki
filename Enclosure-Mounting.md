@@ -65,13 +65,13 @@ I then used double sided tape to stick the Teensy 4.1's RJ45 Magjack to the insi
 ![RJ45_Connector](https://github.com/user-attachments/assets/18e4a589-0417-43d2-9ba4-ca91b0b37db8)
 
 ### Power Switch
-The power switch is a momentary action switch. Click once to turn off, click again to turn on.
+The power switch is a momentary action switch. Click once to turn off, click again to turn on. I used this switch: https://www.amazon.com/dp/B09BKXT1J1
 
 ### PPT In
 This connector is useful if you want to connect a foot switch to activate PTT.
 
 ### Program Switch
-The program switch is a momentary action switch. It is required so that the firmware can be installed and updated in the future.
+The program switch is a momentary action switch. It is required so that the firmware can be installed and updated in the future. i used this switch: https://www.amazon.com/dp/B09BKXT1J1
 
 ### Rear Panel Jacks
 If needed, there are several headers that can be connected to jacks on the rear panel: Paddles, ST Key, Key Out, PTT In. I used these jacks: https://www.amazon.com/dp/B0C9MDDLNG
