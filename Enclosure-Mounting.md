@@ -78,6 +78,14 @@ I used these jacks: https://www.amazon.com/dp/B0C9MDDLNG
 
 The Key Out is polarized - make sure that the GND wire connects to the shield of the panel jack.
 
+| Purpose | 3.5mm Jack | JST-XH Header Connector Wire | Pin Number |
+| ------- | ---------- | ---------------------------- | :--------: |
+| --      | Ring       | --                           |     --     |
+| GND     | Sleeve     | Black                        |     1      |
+| KEY     | Tip        | Red                          |     2      |
+
+![TRS Plug](https://github.com/user-attachments/assets/d1fb5192-d52a-42a1-8e51-716e5623971a)
+
 ### Straight Key Connector Jack
 
 I used these jacks: https://www.amazon.com/dp/B0C9MDDLNG
