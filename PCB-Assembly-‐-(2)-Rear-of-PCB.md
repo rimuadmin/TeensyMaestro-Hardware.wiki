@@ -1,8 +1,8 @@
 ## 1. Solder Female Headers to the PCB
-a. Insert all female headers into your PCB in the correct locations.
-b. Plug the Teensy into the headers (without soldering yet) to align everything flat and square.
-c. Solder the headers to the PCB while the Teensy holds them in place. This helps prevent misalignment.
-d. Once all headers are secure, remove the Teensy and finish your solder joints if needed.
+- Insert all female headers into your PCB in the correct locations.
+- Plug the Teensy into the headers (without soldering yet) to align everything flat and square.
+- Solder the headers to the PCB while the Teensy holds them in place. This helps prevent misalignment.
+- Once all headers are secure, remove the Teensy and finish your solder joints if needed.
 
 ![Teensy 4.1 Female Headers on PCB](https://github.com/user-attachments/assets/0c70309a-ac64-4115-8323-22d0dc1042d3)
 
