@@ -71,7 +71,7 @@ The power switch is a momentary action switch. Click once to turn off, click aga
 This connector is useful if you want to connect a foot switch to activate PTT. RCA Phono connectors are the most commonly used for PTT In. I used these: https://www.amazon.com/dp/B093YX4L9X
 
 ### Program Switch
-The program switch is a momentary action switch. It is required so that the firmware can be installed and updated in the future. i used this switch: https://www.amazon.com/dp/B09BKXT1J1
+The program switch is a momentary action switch. It is required so that the firmware can be installed and updated in the future. I used this switch: https://www.amazon.com/dp/B09BKXT1J1
 
 ### Key Out Connector Jack
 I used these jacks: https://www.amazon.com/dp/B0C9MDDLNG
