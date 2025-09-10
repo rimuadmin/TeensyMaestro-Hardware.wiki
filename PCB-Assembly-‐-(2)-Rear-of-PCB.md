@@ -17,6 +17,7 @@
 
 ![mcp23017_indent_position](https://github.com/user-attachments/assets/ff212b79-17fb-4519-82a9-6128392f7056)
 
+### 3. Opto-isolator
 - Solder the opto-isolator to the PCB. Check the alignment to ensure the opto-isolator is oriented correctly. The picture below shows the dot on the opto-isolator that should match the position of the dot on the PCB.
 
 ![opto_isolator_position](https://github.com/user-attachments/assets/1f2f5096-4208-4206-8dd6-b01e88a8be18)
@@ -25,7 +26,7 @@
 ![pcb_sockets_opto](https://github.com/user-attachments/assets/7c6bd3e9-0010-497d-a0d0-2c693b7a4114)
 
 
-## 3. Solder Capacitors
+## 4. Solder Capacitors
 
 - Solder capacitors to the PCB. All the capacitors are the same value and they are not polarized, so orientation doesn't matter. This diagram shows the position of all the capacitors outlined in red:
 
@@ -35,7 +36,7 @@
 ![pcb_sockets_caps](https://github.com/user-attachments/assets/a2f4b205-6a1e-444b-a63d-c9cbac7a0c00)
 
 
-## 4. Solder Resistors
+## 5. Solder Resistors
 - Solder the 1K horizontal resistors (R1, R2, R3, R4) to the PCB:
 ![resistor-1k-positions](https://github.com/user-attachments/assets/479238d9-6849-4435-91b8-e5cbdfa0a232)
 
@@ -48,7 +49,7 @@
 - Solder the 100 Ohm resistor (R5) to the PCB:
 ![resistor-100R-position](https://github.com/user-attachments/assets/0d35ff44-8518-44c7-b533-3ef45ccb8802)
 
-## 5. Solder Header Connectors
+## 6. Solder Header Connectors
 
 - Solder 2-pin header connectors to the PCB. Match the connector orientation with the footprint on the PCB.
 ![XH_2-pin_connectors](https://github.com/user-attachments/assets/0ecdf37d-9fdd-45e4-b4a9-2b91677a1d53)
@@ -68,7 +69,7 @@
 - Solder 10-pin header connectors to the PCB. Match the connector orientation with the footprint on the PCB.
 ![XH_10-pin_connector](https://github.com/user-attachments/assets/49f667bc-e328-4e32-a126-dcc175101764)
 
-## 6. Check PCB
+## 7. Check PCB
 
 - Carefully check all solder connections. The display will cover some components and you will not have another chance to correct some solder joints.
 
