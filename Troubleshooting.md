@@ -6,3 +6,8 @@
 
 This picture shows the correct orientation of the ribbon cable connector:
 ![teensy4 1_ethernet](https://github.com/user-attachments/assets/a2f50fae-d1fd-457a-b281-0994a5eb8146)
+
+The Teensy 4.1 MagJack activity LED:
+
+![teensy4 1_magjack](https://github.com/user-attachments/assets/be8a533e-4070-4c44-8a68-513f85e11473)
+
