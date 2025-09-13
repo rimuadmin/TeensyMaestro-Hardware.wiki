@@ -4,7 +4,7 @@ These instructions describe how you can order PCBs and Front Panels yourself. To
 ## Group Buy
 Several individuals have organized group buys of PCBs and Front Panels with significant price savings. Others are planning on providing kits of all the parts. Please check the following groups for more details: 
 - https://groups.io/g/FlexRadioSmartSDR 
-- https://community.flexradio.com/
+- https://community.flexradio.com
 
 ## Ordering
 If you want to order your own boards then follow these instructions:
