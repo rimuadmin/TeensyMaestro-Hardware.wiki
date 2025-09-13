@@ -4,8 +4,8 @@
 | Teensy 4.1                                  |   1   | The same board is available from either Digikey or AdaFruit: <ul><li>https://www.digikey.com/en/products/detail/sparkfun-electronics/16771/12180099</li><li>https://www.adafruit.com/product/4622</li></ul>The Teensy 4.1 and Ethernet kit are available in a single kit from Amazon: <ul><li>https://www.amazon.com/PJRC-Cortex-M7-iMXRT1062-Microcontroller-Development/dp/B08RSCFBNF</li></ul>*Warning: Be careful not to purchase the 'Teensy 4.1 without Ethernet' as that board doesn't have an Ethernet PHY chip and can't be used for this project.* |
 | Teensy 4.1 Ethernet kit                     |   1   | https://www.digikey.com/en/products/detail/sparkfun-electronics/18615/15775140                 |
 | MicroSD card, 16 to 64 GB, A1, UHS I, U1    |   1   | The card only needs to hold a single configuration file, and so it doesn't need to be large capacity. Smaller capacity cards (32 GB or less) formatted as FAT32 and are ideal. Larger capacity cards (i.e. 64 GB, A1, UHS I, U1) formatted as exFAT are known to work as well. |
-| Main PCB                                    |   1   | See 'Ordering the PCB and Front Panel' wiki page.                                              |
-| Front Panel (either Aluminum or FR4)        |   1   | See 'Ordering the PCB and Front Panel' wiki page.                                              |
+| Main PCB                                    |   1   | See [Ordering the PCB and Front Panel](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Ordering-the-PCB-and-Front-Panel) wiki page.                                              |
+| Front Panel (either Aluminum or FR4)        |   1   | See [Ordering the PCB and Front Panel](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Ordering-the-PCB-and-Front-Panel) wiki page.                                              |
 | MCP23008 I/O Expander                       |   2   | https://www.digikey.com/en/products/detail/microchip-technology/MCP23008-E-P/735951            |
 | MCP23017 I/O Expander                       |   1   | https://www.digikey.com/en/products/detail/microchip-technology/mcp23017-e-sp/894272           |
 | LTV-817 Optoisolator                        |   1   | https://www.digikey.com/en/products/detail/liteon/LTV-817/385836                               |
@@ -22,8 +22,8 @@
 | MEC Switches 3ETH9 Pushbutton 12mm          |   4   | https://www.digikey.com/en/products/detail/mec-switches/3ETH9-12-0/5253118                     |
 | Black Aluminum 6mm shaft, 17mm wide knobs   |   9   | Buy three packs of https://www.amazon.com/dp/B07TXYBB7Z							     	       |
 | <ul><li>9 x 2-pin JST-XH Headers</li><li>1 x 3-pin JST-XH Headers</li><li>1 x 4-pin JST-XH Headers</li><li>2 x 5-pin JST-XH Headers</li><li>2 x 10-pin JST-XH Headers</li></ul>                |   15   | Buy one pack containing multiple sizes: https://www.amazon.com/gp/product/B0DS2GHWRS               |
-| 40 Pin 2.54mm Single Row Male Header        |   1   | Buy one pack containing 30 pieces & cut pieces to length: https://www.amazon.com/dp/B0F2FL972R (if out of stock see alternative parts list) |
-| 40 Pin 2.54mm Single Row Female PCB Header  |   1   | Buy one pack containing 60 pieces & cut pieces to length: https://www.amazon.com/dp/B07CGGSDWF (if out of stock see alternative parts list) |
+| 40 Pin 2.54mm Single Row Male Header        |   1   | Buy one pack containing 30 pieces & cut pieces to length: https://www.amazon.com/dp/B0F2FL972R <p>(if out of stock see alternative parts list) |
+| 40 Pin 2.54mm Single Row Female PCB Header  |   1   | Buy one pack containing 60 pieces & cut pieces to length: https://www.amazon.com/dp/B07CGGSDWF <p>(if out of stock see alternative parts list) |
 | DIP IC Socket 18 pin                        |   2   |  |
 | DIP IC Socket 28 pin                        |   1   |  | 
 | M2.5 x 6mm + 6mm brass hex spacer standoffs |   6   | https://www.amazon.com/dp/B08F2F96HM                                                           |
