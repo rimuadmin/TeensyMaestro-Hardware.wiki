@@ -2,7 +2,9 @@
 These instructions describe how you can order PCBs and Front Panels yourself. To date, everyone we're aware of has used the fabricator jlcpcb.com. Their minimum order quantity is 5 PCBs and/or 5 Front Panels, so finding a group of people who want to purchase at the same time is considerably cheaper.
 
 ## Group Buy
-Several individuals have organized group buys of PCBs and Front Panels with significant price savings. Others are planning on providing kits of all the parts. Please check the following groups for more details: https://groups.io/g/FlexRadioSmartSDR and https://community.flexradio.com/
+Several individuals have organized group buys of PCBs and Front Panels with significant price savings. Others are planning on providing kits of all the parts. Please check the following groups for more details: 
+- https://groups.io/g/FlexRadioSmartSDR 
+- https://community.flexradio.com/
 
 ## Ordering
 If you want to order your own boards then follow these instructions:
