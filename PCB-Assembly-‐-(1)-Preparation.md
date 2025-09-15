@@ -11,8 +11,8 @@
 #### a. TFT Display Module
 On the rear of the display module we see:
 - 4 holes for pins on the left side marked sd_cs, sd_mosi, sd-miso and sd_sck. These are for wiring the SD Card and are not used by the TeensyMaestro circuit. 
-- An SD Card holder.
-- A 14-pin header on the right side.
+- An SD Card holder, not used by the TeensyMaestro circuit.
+- A 14-pin header on the right side that is used by the circuit.
 
 ![tft_display_rear](https://github.com/user-attachments/assets/8e3d8c80-8ec4-406c-aa4a-ec000c8ec8e1)
 
