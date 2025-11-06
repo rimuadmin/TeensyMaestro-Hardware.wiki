@@ -34,4 +34,4 @@ Here are the steps:
 
 ![img-2487-jpg](https://github.com/user-attachments/assets/0506c10e-1899-49ae-8a22-a5cad3252009)
 
-After reassembly, modify the voltage rating on the label to say 5v. The encoders will no longer support any higher value.
+After reassembly, modify the voltage rating on the label to say 5v. The encoders will no longer support voltages higher than 5v.
