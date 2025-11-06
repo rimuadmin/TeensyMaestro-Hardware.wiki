@@ -1,5 +1,5 @@
 * [Home](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki)
-* [PCB Corrections](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/PCB-Rev-3-Correction)
+* [PCB Corrections](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/PCB-Rev-3-Correction) :warning: 
 * [Circuit Design](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Circuit-Design)
 * [Bill of Materials](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Bill-of-Materials)
 * [Ordering the PCB and Front Panel](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Ordering-the-PCB-and-Front-Panel)
