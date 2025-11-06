@@ -3,7 +3,7 @@
 ### Symptoms:
 The TeensyMaestro works correctly but the LEDs on the Teensy4.1 MagJack connector do not light up. 
 
-### Resolution
+### Resolution:
 This is caused when the 6-pin ribbon cable is connected to the Teensy 4.1 with the wrong orientation. Reverse the connection and the LED will blink when there is network activity.
 
 This picture shows the correct orientation of the ribbon cable connector:
