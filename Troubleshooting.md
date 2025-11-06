@@ -11,11 +11,11 @@ The Teensy 4.1 MagJack activity LED:
 
 ![teensy4 1_magjack](https://github.com/user-attachments/assets/be8a533e-4070-4c44-8a68-513f85e11473)
 
-## 2. Intermittent Response from Slice Tuner Optical Encoder During Adjustment
+## 2. Intermittent Responses from Slice Tuner Optical Encoders
 
-**Symptoms:** After powering up the TM, neither Slice tuning encoder works immediately. Once working they stutter when tuning.
+**Symptoms:** After powering up the Teensy Maestro, neither slice tuning encoder works immediately. Once working they stutter when tuning.
 
-**Resolution:** Not all Optical Encoders purchased from Amazon are identical. Internally they have very different circuit boards. While both use a 7805 5v linear voltage regulator, some encoders work with a 5v supply and others do not. 
+**Resolution:** Not all Optical Encoders purchased from Amazon with the same part number are identical. Internally they have very different circuit boards. While both use a 7805 5v linear voltage regulator, some encoders work with a 5v supply and others do not. 
 
 This remedy was provided by Jonathan (G4LVV) who had experienced this issue and figured out a solution.
 
