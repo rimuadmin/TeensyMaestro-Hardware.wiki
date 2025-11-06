@@ -1,4 +1,4 @@
-### Activity LED on the Ethernet RJ45 Mag Jack does not blink
+### 1. Activity LED on the Ethernet RJ45 Mag Jack does not blink
 
 **Symptoms:** The TeensyMaestro works correctly but the LEDs on the Teensy4.1 MagJack connector do not light up. 
 
@@ -11,7 +11,7 @@ The Teensy 4.1 MagJack activity LED:
 
 ![teensy4 1_magjack](https://github.com/user-attachments/assets/be8a533e-4070-4c44-8a68-513f85e11473)
 
-### - Intermittent Response from Slice Tuner Optical Encoder During Adjustment
+### 2. Intermittent Response from Slice Tuner Optical Encoder During Adjustment
 
 **Symptoms:** After powering up the TM, neither Slice tuning encoder works immediately. Once working they stutter when tuning.
 
