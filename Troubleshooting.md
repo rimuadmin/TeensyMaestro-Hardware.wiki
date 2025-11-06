@@ -33,7 +33,7 @@ Here are the steps:
 
 ![img-2486-jpg](https://github.com/user-attachments/assets/9a58900f-a4b8-41b2-8e60-29741b5d77f8)
 
-5. There are 0805 resistor pads conveniently located to bypass the 7805.
+5. There are 0805 resistor pads (R5) conveniently located to bypass the 7805.
 6. In this example a leaded 10 Ohm resistor was used to provide in-rush protection.
 
 ![img-2487-jpg](https://github.com/user-attachments/assets/0506c10e-1899-49ae-8a22-a5cad3252009)
