@@ -28,7 +28,9 @@
 
 ## 4. Solder Capacitors
 
-- Solder capacitors to the PCB. All the capacitors are the same value and they are not polarized, so orientation doesn't matter. This diagram shows the position of all the capacitors outlined in red:
+- Solder capacitors to the PCB. They are not polarized, so orientation doesn't matter
+- Four capacitors (C9, 10, C25, C26) are 1nF.
+- The remaining the capacitors are all 100nF. This diagram shows the position of all the capacitors outlined in red:
 
 ![tm_capacitor_positions](https://github.com/user-attachments/assets/ec20ea1a-52b2-40b4-b836-af5f636478b4)
 
@@ -37,13 +39,17 @@
 
 
 ## 5. Solder Resistors
-- Solder the 1K horizontal resistors (R1, R2, R3, R4) to the PCB:
+- :warning: WARNING: DO NOT SOLDER SOLDER RESISTORS R1, R2, R3, R4 TO THE PCB. :warning: 
+- THESE RESISTORS SHOULD NOT BE POPULATED.
+
 ![resistor-1k-positions](https://github.com/user-attachments/assets/479238d9-6849-4435-91b8-e5cbdfa0a232)
 
 - Solder the 1K vertical resistor (R6) to the PCB:
+
 ![resistor-1k-vert-positions](https://github.com/user-attachments/assets/a2f2e0a7-4dac-41ca-8f22-5cc998951779)
 
 - Solder the 4.7K resistors (R7, R8) to the PCB:
+
 ![resistor-4k7-positions](https://github.com/user-attachments/assets/62dab001-e371-4a60-b2af-3d72b72baa3c)
 
 - Solder the 100 Ohm resistor (R5) to the PCB:
