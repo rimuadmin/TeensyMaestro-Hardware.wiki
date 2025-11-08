@@ -20,7 +20,7 @@ To avoid overvoltage and maintain proper debounce behavior:
 - External pull-ups (R1–R4) are redundant and unsafe → remove them.
 - Capacitors (C9, C10, C25, C26) must be adjusted to 1nF to preserve the RC time constant
 
-It turns out that this has improved the encoder tuning.
+Interestingly, this change improves tuning performance: the encoders now support a higher top speed while maintaining stable behavior.
 
 ### :pray: Acknowledgment
 Thanks to Jonathan (G4LVV) for identifying and validating this elegant fix
