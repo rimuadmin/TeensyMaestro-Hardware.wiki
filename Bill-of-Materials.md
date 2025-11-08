@@ -11,7 +11,7 @@
 | LTV-817 Optoisolator                        |   1   | https://www.digikey.com/en/products/detail/liteon/LTV-817/385836                               |
 | 1nF THT MMC Capacitors                      |   4   |                                                                                                |
 | 100nF THT MMC Capacitors                    |   59  | Buy one pack: https://www.amazon.com/dp/B08B3VCK42                                             |
-| 1K Resistors (1/4 W through-hole)           |   5   | 1K Ohm resistors                                                                               |
+| 1K Resistors (1/4 W through-hole)           |   1   | 1K Ohm resistors                                                                               |
 | 4K7 Resistors (1/4 W through-hole)          |   2   | 4.7K Ohm resistors                                                                             |
 | 100R Resistors (1/4 W through-hole)         |   1   | 100 Ohm resistor                                                                               |
 | 4.0in 480x320 TFT Touch Screen LCD          |   1   | https://www.amazon.com/dp/B0CKRJ81B5                                                           |
