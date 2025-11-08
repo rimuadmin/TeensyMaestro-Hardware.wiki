@@ -1,3 +1,4 @@
+# Menu
 * :house: [Home](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki)
 * :warning: [PCB Corrections](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/PCB-Rev-3-Correction) 
 * :triangular_ruler: [Circuit Design](https://github.com/rimuadmin/TeensyMaestro-Hardware/wiki/Circuit-Design)
