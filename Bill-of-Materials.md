@@ -9,7 +9,8 @@
 | MCP23008 I/O Expander                       |   2   | https://www.digikey.com/en/products/detail/microchip-technology/MCP23008-E-P/735951            |
 | MCP23017 I/O Expander                       |   1   | https://www.digikey.com/en/products/detail/microchip-technology/mcp23017-e-sp/894272           |
 | LTV-817 Optoisolator                        |   1   | https://www.digikey.com/en/products/detail/liteon/LTV-817/385836                               |
-| 100nF THT MMC Capacitors                    |   63  | Buy one pack: https://www.amazon.com/dp/B08B3VCK42                                             |
+| 1nF THT MMC Capacitors                      |   4   |                                                                                                |
+| 100nF THT MMC Capacitors                    |   59  | Buy one pack: https://www.amazon.com/dp/B08B3VCK42                                             |
 | 1K Resistors (1/4 W through-hole)           |   5   | 1K Ohm resistors                                                                               |
 | 4K7 Resistors (1/4 W through-hole)          |   2   | 4.7K Ohm resistors                                                                             |
 | 100R Resistors (1/4 W through-hole)         |   1   | 100 Ohm resistor                                                                               |
