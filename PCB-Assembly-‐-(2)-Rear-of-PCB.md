@@ -42,7 +42,7 @@
 - :warning: WARNING: DO NOT SOLDER SOLDER RESISTORS R1, R2, R3, R4 TO THE PCB. :warning: 
 - THESE RESISTORS SHOULD NOT BE POPULATED.
 
-![resistor-1k-positions](https://github.com/user-attachments/assets/479238d9-6849-4435-91b8-e5cbdfa0a232)
+![resistor-1k-positions](https://github.com/user-attachments/assets/70501c38-be71-4780-af6d-f0b7968422eb)
 
 - Solder the 1K vertical resistor (R6) to the PCB:
 
