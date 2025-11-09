@@ -1,9 +1,9 @@
 ## 1. Activity LED on the Ethernet RJ45 Mag Jack does not blink
 
-### Symptoms:
+### :jigsaw: Symptoms:
 The TeensyMaestro works correctly but the LEDs on the Teensy4.1 MagJack connector do not light up. 
 
-### Resolution:
+### :hammer_and_wrench: Resolution:
 This is caused when the 6-pin ribbon cable is connected to the Teensy 4.1 with the wrong orientation. Reverse the connection and the LED will blink when there is network activity.
 
 This picture shows the correct orientation of the ribbon cable connector:
@@ -18,12 +18,13 @@ The Teensy 4.1 MagJack activity LED:
 ### :pray: Acknowledgements
 This remedy was provided by Jonathan (G4LVV) who had experienced this issue and figured out a solution.
 
-### Symptoms:
+### :jigsaw: Symptoms:
 After powering up the Teensy Maestro, neither slice tuning encoder works immediately. Once working they stutter when tuning.
 
-### Resolution:
+### :books: Explanation:
 Not all Optical Encoders purchased from Amazon with the same part number are identical. Internally they have very different circuit boards. While both use a 7805 5v linear voltage regulator, some encoders work with a 5v supply and others do not. 
 
+### :hammer_and_wrench: Resolution:
 Summary: take apart the encoder, de-solder the voltage regulator and replace with a 10 ohm resistor. That will allow the encoder to work with 5v (but no higher voltage).
 
 Here are the steps:
