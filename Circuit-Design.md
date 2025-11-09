@@ -2,7 +2,7 @@
 
 This PDF in the repository contains a schematic design:
 
-[Schematic Design](https://raw.githubusercontent.com/rimuadmin/TeensyMaestro-Hardware/blob/main/TeensyMaestro%20Main%20PCB/TeensyMaestro%20Main%20PCB.pdf)
+[Schematic Design](https://github.com/rimuadmin/TeensyMaestro-Hardware/blob/main/TeensyMaestro%20Main%20PCB/TeensyMaestro%20Main%20PCB.pdf)
 
 ## Gerber Files
 
