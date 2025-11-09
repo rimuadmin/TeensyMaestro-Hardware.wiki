@@ -15,13 +15,14 @@ The Teensy 4.1 MagJack activity LED:
 
 ## 2. Intermittent Responses from Slice Tuner Optical Encoders
 
+### :pray: Acknowledgements
+This remedy was provided by Jonathan (G4LVV) who had experienced this issue and figured out a solution.
+
 ### Symptoms:
 After powering up the Teensy Maestro, neither slice tuning encoder works immediately. Once working they stutter when tuning.
 
 ### Resolution:
 Not all Optical Encoders purchased from Amazon with the same part number are identical. Internally they have very different circuit boards. While both use a 7805 5v linear voltage regulator, some encoders work with a 5v supply and others do not. 
-
-This remedy was provided by Jonathan (G4LVV) who had experienced this issue and figured out a solution.
 
 Summary: take apart the encoder, de-solder the voltage regulator and replace with a 10 ohm resistor. That will allow the encoder to work with 5v (but no higher voltage).
 
