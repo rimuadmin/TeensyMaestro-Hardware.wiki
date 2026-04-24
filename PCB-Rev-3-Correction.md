@@ -23,6 +23,6 @@ To avoid overvoltage and maintain proper behavior:
 Interestingly, this change improves tuning performance: the encoders now support a higher top speed while maintaining stable behavior.
 
 ### :pray: Acknowledgment
-Thanks to Jonathan (G4LVV) for identifying and validating this elegant fix
+Thanks to Jonathan (G4IVV) for identifying and validating this elegant fix
 
 
